@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1673513,
       "digest": "sha256:9f00b0e3047e081eb192a775e23d19706290764ad83bdcd3aadc17b17a55b385",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2025-09-13T17:51:56Z",
       "updated_at": "2025-09-13T17:51:57Z",
       "browser_download_url": "https://github.com/bschaatsbergen/cidr/releases/download/v2.3.0/cidr_2.3.0_darwin_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1643991,
       "digest": "sha256:973096662464dac2c1405eda0d74ba606f08c979574067567cd3ce4cb1dccfc1",
-      "download_count": 656,
+      "download_count": 657,
       "created_at": "2025-09-13T17:51:56Z",
       "updated_at": "2025-09-13T17:51:57Z",
       "browser_download_url": "https://github.com/bschaatsbergen/cidr/releases/download/v2.3.0/cidr_2.3.0_linux_amd64.tar.gz"
